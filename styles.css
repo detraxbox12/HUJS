@@ -1,0 +1,91 @@
+body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background-color: #f5f5f5;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    /* --- Formulario --- */
+    input, textarea {
+      display: block;
+      width: 100%;
+      margin: 6px 0 14px 0;
+      padding: 8px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      padding: 9px 18px;
+      font-size: 14px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    #btnAgregar {
+      background-color: #4CAF50;
+      color: white;
+      margin-bottom: 8px;
+    }
+
+    #btnSync {
+      background-color: #2196F3;
+      color: white;
+    }
+
+    /* --- Mensajes de éxito/error --- */
+    #mensaje {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      display: none;
+    }
+
+    .exito { background-color: #d4edda; color: #155724; display: block !important; }
+    .error { background-color: #f8d7da; color: #721c24; display: block !important; }
+
+    /* --- Lista de productos --- */
+    #listaProductos {
+      list-style: none;
+      padding: 0;
+      margin-top: 24px;
+    }
+
+    #listaProductos li {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .btnEliminar {
+      background-color: #e74c3c;
+      color: white;
+      font-size: 13px;
+      padding: 6px 12px;
+    }
+
+    /* --- Sección de la API --- */
+    #resultadoAPI {
+      margin-top: 20px;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 13px;
+      color: #333;
+      white-space: pre-wrap;
+      display: none;
+    }

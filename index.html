@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Lista de Productos</title>
+  </head>
+  <body>
+    <h1>Lista de Productos</h1>
+
+    <!-- Formulario para agregar productos -->
+    <label>Nombre del producto:</label>
+    <input type="text" id="inputNombre" placeholder="Ej: Mochila" />
+
+    <label>Precio ($):</label>
+    <input type="number" id="inputPrecio" placeholder="Ej: 25000" />
+
+    <label>Descripción:</label>
+    <textarea
+      id="inputDesc"
+      placeholder="Ej: Mochila negra con bolsillos"
+    ></textarea>
+
+    <button id="btnAgregar">Agregar producto</button>
+
+    <!-- Mensaje de éxito o error -->
+    <div id="mensaje"></div>
+
+    <!-- Lista donde aparecen los productos -->
+    <ul id="listaProductos"></ul>
+
+    <!-- Botón para llamar a la API -->
+    <button id="btnSync"> Obtener datos de la API</button>
+
+    <!-- Aqui mostramos la respuesta de la API -->
+    <div id="resultadoAPI"></div>
+
+    <!-- Enlazamos el archivo javascript -->
+    <script src="app.js"></script>
+  </body>
+</html>

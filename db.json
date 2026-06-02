@@ -1,0 +1,28 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Mochila",
+      "precio": 25000,
+      "desc": "Mochila negra con varios bolsillos"
+    },
+    {
+      "id": "2",
+      "nombre": "Audífonos",
+      "precio": 80000,
+      "desc": "Audífonos inalámbricos con cancelación de ruido"
+    },
+    {
+      "id": "3",
+      "nombre": "Lámpara de escritorio",
+      "precio": 35000,
+      "desc": "Lámpara LED con luz cálida y fría"
+    },
+    {
+      "id": "29be",
+      "nombre": "camisa",
+      "precio": 500,
+      "desc": "camisa roja"
+    }
+  ]
+}
